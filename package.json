@@ -1,0 +1,50 @@
+{
+  "name": "biohackathon2025",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --fix",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
+  },
+  "dependencies": {
+    "@nightingale-elements/nightingale-sequence": "^5.6.0",
+    "d3": "^7.9.0",
+    "graphology": "^0.26.0",
+    "pdbe-molstar": "^3.8.0",
+    "pinia": "^3.0.3",
+    "sigma": "^3.0.2",
+    "vue": "^3.5.18",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "@chromatic-com/storybook": "^4.1.2",
+    "@eslint/js": "^9.31.0",
+    "@storybook/addon-a11y": "^10.0.1",
+    "@storybook/addon-docs": "^10.0.1",
+    "@storybook/addon-onboarding": "^10.0.1",
+    "@storybook/addon-vitest": "^10.0.1",
+    "@storybook/vue3-vite": "^10.0.1",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vitest/browser": "^3.2.4",
+    "@vitest/coverage-v8": "^3.2.4",
+    "eslint": "^9.31.0",
+    "eslint-plugin-storybook": "^10.0.1",
+    "eslint-plugin-vue": "~10.3.0",
+    "globals": "^16.3.0",
+    "playwright": "^1.55.1",
+    "pug-plain-loader": "^1.1.0",
+    "sass": "^1.81.0",
+    "storybook": "^10.0.1",
+    "vite": "^7.0.6",
+    "vite-plugin-vue-devtools": "^8.0.0",
+    "vitest": "^3.2.4"
+  }
+}
